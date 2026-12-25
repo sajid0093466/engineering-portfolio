@@ -14,10 +14,12 @@
   <a class="home" href="#top">Sajid Mohammad</a>
   <div>
     <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
     <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#hardware">Hardware</a>
+    <a href="#firmware">Firmware</a>
+    <a href="#projects">PCB projects</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
@@ -49,18 +51,173 @@
     </div>
   </section>
 
+  <section id="education" class="tint">
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><strong>PhD, AI-Integrated Sensor Systems (2023 – present)</strong><br>Auckland University of Technology (AUT), New Zealand</li>
+      <li><strong>M.Tech., Power Electronics and Drive Systems Engineering (2017 – 2019)</strong><br>Vellore Institute of Technology (VIT), India</li>
+      <li><strong>B.Tech., Electronics and Communication Engineering (2012 – 2016)</strong><br>Shri Mata Vaishno Devi University, India</li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Work experience</h2>
+      <article class="job">
+        <header>
+          <h3>PhD Researcher: Embedded Sensor Systems &amp; AI <span>(Feb 2024 – Present)</span></h3>
+          <p>Auckland University of Technology (AUT), Auckland, New Zealand</p>
+        </header>
+        <div>
+          <ul>
+          <li>Built end-to-end acquisition, synchronisation, preprocessing and annotation pipelines for multi-modal Image and video, sensor streams (radar, thermopile, capacitive, IMU, PIR, MoCap, VIVE).</li>
+          <li>Applied Kalman, Butterworth and median filtering to raw sensor streams to produce clean, curated ground-truth datasets.</li>
+          <li>Exported models to ONNX and optimised them with TensorRT for low-latency inference. Used CUDA/cuDNN GPU acceleration on NVIDIA hardware. Defined NPU/TPU partitioning strategies for resource-constrained embedded vision targets.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Senior Hardware &amp; Firmware Researcher <span>(May 2023 – May 2024)</span></h3>
+          <p>AlmaScience, Lisbon, Portugal</p>
+        </header>
+        <div>
+          <ul>
+          <li>Led a team of 3 engineers developing hardware and firmware for medical-grade paper technology and life-science products, taking each design from requirements and schematics through firmware bring-up and production validation.</li>
+          <li>Designed, prototyped and characterised wireless charging devices for paper-based technology, wearable and biomedical products. Built the wireless power transfer (WPT) circuits and firmware control loops, then validated efficiency, thermal performance and coil coupling across operating conditions.</li>
+          <li>Managed PCB development from requirements, component selection and sourcing through multi-layer layout with signal integrity, power planes and EMI zoning. Ran DFM/DRC reviews, released Gerber and drill files, coordinated prototype builds and brought up the boards.</li>
+          <li>Wrote embedded C/C++ firmware for sensor capture and data transmission on ESP32, FPGA and Raspberry Pi prototypes. Brought up motion-capture hardware for bionics research, debugging peripheral initialisation and verifying driver-level firmware.</li>
+          </ul>
+        <details>
+          <summary>Show 4 more</summary>
+          <ul>
+          <li>Designed alcohol-testing equipment for a manufacturing client, a weight-sensing system and a battery management system (BMS).</li>
+          <li>Wrote and ran validation test plans covering functional verification, power sequencing, SPI/I2C/UART interfaces and thermal characterisation. Ran component- and product-level reliability tests across different environmental conditions and issued formal reports with acceptance criteria and deviation records.</li>
+          <li>Prepared schematics, BOMs, assembly drawings and test specifications for CE pre-compliance. Worked with contract PCB assembly suppliers on DFM feedback, component substitutions and first-article inspection, and managed component supply and inventory.</li>
+          <li>Maintained PLC, HMI and CNC configuration backups for production automation systems, and investigated and resolved production hardware faults to restore operation.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Project Engineer: NPI &amp; Hardware Lifecycle <span>(Dec 2021 – May 2023)</span></h3>
+          <p>Cisco Systems R&amp;D, Bangalore, India</p>
+        </header>
+        <div>
+          <ul>
+          <li>Led a 4-person team supporting new product introduction for the Cisco Silicon One platform, taking boards through qualification from prototype (P0) to production release (P4).</li>
+          <li>Coordinated CAD, firmware, test, hardware, manufacturing and PCB vendor teams to resolve design-change impacts, DFM issues and board bring-up defects, working in Agile PLM, Cesium, Valour, and Cadence Allegro. Provided hardware inputs to manufacturing process instructions.</li>
+          <li>Investigated production escapes and RMA returns hands-on. Inspected and electrically characterised returned boards, documented failure modes, identified root causes and issued failure-analysis reports to quality and engineering teams.</li>
+          <li>Performed hardware functional-safety analyses (FMEA, FMEDA, FTA, DFA) to ISO 26262 Part 5, with formal reports and traceability between safety requirements and hardware design controls.</li>
+          </ul>
+        <details>
+          <summary>Show 4 more</summary>
+          <ul>
+          <li>Ran DFMA reviews and FabOut assessments at each build stage, and managed the resulting ECOs, deviation approvals and engineering-change documentation.</li>
+          <li>Supported pilot builds and production ramp by reviewing assembly process instructions, assessing contract-manufacturer DFM feedback and leading yield investigations. Approved engineering deviations to unblock production.</li>
+          <li>Ran component- and product-level reliability testing across different environmental conditions, alongside MTBF prediction and derating analysis.</li>
+          <li>Managed component engineering across silicon and passive parts, covering lifecycle tracking, PCN impact analysis, obsolescence risk and alternate-part qualification. Kept APN/MPN, qualification, PCN and RoHS compliance records, and handled cost and quality escalations with the Central Purchase Team.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Senior Embedded Hardware &amp; Firmware Engineer <span>(May 2019 – Dec 2021)</span></h3>
+          <p>Brandenburg UK Pvt. Ltd., Bangalore, India</p>
+        </header>
+        <div>
+          <ul>
+          <li>Led a team of 7–8 engineers and took five products from concept to production: an indoor air-quality IoT device, LED drivers, a high-power supply, a capacitive paste-detection sensor and a laser-based product. Owned each one end to end, from schematic and PCB through testing, validation, manufacturing support and customer support.</li>
+          <li>Built the indoor air-quality IoT device around an STM32F4 with PM2.5, TVOC, CO2 and temperature/RH sensors. Wrote its FreeRTOS firmware for real-time sensor fusion and Kalman/IIR/FIR filtering, added Sigfox and Wi-Fi cloud telemetry and validated sensor accuracy and noise through final qualification.</li>
+          <li>Designed AC/DC and DC/DC LED driver products for high- and low-power lighting, including closed-loop control firmware with duty-cycle control, fault detection and protection state machines. Validated them electrically and thermally under variable load profiles using Chroma LED loads.</li>
+          <li>Designed mains-isolated Flyback converters with PFC front-end stages, covering primary/secondary magnetics, snubber networks and control-IC selection. Measured power factor and THD against IEC/EN 61000-3-2 on the bench.</li>
+          <li>Designed multi-layer mixed-signal PCBs in Altium Designer and SolidWorks PCB, from schematic capture and component selection to layout with power planes, EMI-conscious routing and impedance control. Ran DRC/DFM checks, released Gerber and stack-up packages to vendors and brought up the first articles.</li>
+          <li>Wrote and optimised Embedded C firmware for STM32, TI and ESP32/ESP8266 targets in STM32CubeIDE, Keil µVision5 and IAR Workbench. Implemented and validated I2C, SPI, CAN, UART, Ethernet, Wi-Fi and Sigfox communication stacks.</li>
+          <li>Led EMI/EMC pre-compliance test campaigns and worked with accredited labs on UL/cUL, CE/GS, FCC and RoHS certification, producing the formal test reports needed for international markets.</li>
+          </ul>
+        <details>
+          <summary>Show 11 more</summary>
+          <ul>
+          <li>Ran design reviews, mentored junior engineers and set the team's firmware coding and documentation standards.</li>
+          <li>Designed synchronous Buck, Boost and SEPIC DC/DC stages for battery- and bus-powered products, selecting control ICs, inductors, MOSFETs and compensation networks. Verified efficiency, load/line regulation, transient response and ripple across temperature.</li>
+          <li>Designed board-level power management around 32/64-bit ARM Cortex MCUs and TI processors, with Buck, Boost and LDO regulators, oscillators, on-board battery management and bidirectional charging. Verified power-on sequencing and peripheral bring-up.</li>
+          <li>Ran worst-case simulations and calculations in PSpice, PSIM and MATLAB/Simulink to verify designs before build. Reduced BOM cost through component reviews and equivalent-part substitution.</li>
+          <li>Integrated capacitive, optical and touchpad sensing into complete products, including the capacitive paste-detection sensor. Validated noise performance and system response from sensor selection to final qualification.</li>
+          <li>Wrote hardware test plans, procedures and validation reports for DVT and PVT, with acceptance criteria for voltage, current, efficiency, ripple and timing margins. Ran component- and product-level reliability tests across different environmental conditions and kept the deviation and qualification records.</li>
+          <li>Debugged, soldered, reworked, flashed and functionally tested boards from prototype to production. Isolated faults at component and board level with oscilloscopes, logic analysers, bench PSUs and ST-Link/Segger debuggers.</li>
+          <li>Resolved field failures and production faults by reproducing them in the lab, capturing scope and logic-analyser waveforms and isolating the failing components. Issued corrective design or BOM updates.</li>
+          <li>Supported contract manufacturers through FAI and production ramp, resolving assembly and in-circuit test issues, reviewing process deviations and approving engineering changes that fixed yield problems.</li>
+          <li>Supported customers and system integrators after sale by triaging field failure reports, diagnosing issues in the lab and writing application notes, troubleshooting guides and corrective-action reports.</li>
+          <li>Set up and equipped the in-house power electronics and embedded systems R&amp;D lab and established its test standards. The lab supported product development, validation and failure analysis.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Embedded Hardware Engineer <span>(Jun 2018 – May 2019)</span></h3>
+          <p>Brandenburg UK Pvt. Ltd., Bangalore, India</p>
+        </header>
+        <div>
+          <ul>
+          <li>Designed and brought up prototype boards on STM32 (ARM Cortex-M), TI, AVR, DSP and Xilinx Spartan-6 FPGA platforms, running power-on sequencing tests and peripheral bring-up.</li>
+          <li>Wrote and verified driver-level firmware for USB, SPI, I2C, CAN and UART interfaces in Keil µVision5 on STM32F4 Discovery and evaluation boards.</li>
+          <li>Integrated RF transceiver modules into wireless sensor devices, addressed signal-integrity requirements and characterised antenna performance with bench RF instrumentation.</li>
+          </ul>
+        <details>
+          <summary>Show 2 more</summary>
+          <ul>
+          <li>Wrote hardware design specifications, test plans and formal test-result documentation, and kept engineering records under revision control through each design iteration.</li>
+          <li>Set up and maintained embedded test infrastructure, PCB debugging workstations and component characterisation benches.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>IC Design &amp; Verification Engineer <span>(2016 – 2017)</span></h3>
+          <p>Texas Instruments, Florida, USA</p>
+        </header>
+        <div>
+          <ul>
+          <li>Tested and verified analog and digital ICs, running functional test sequences and documenting pass/fail results against specifications.</li>
+          <li>Captured waveforms and took parametric and frequency-response measurements, then wrote the formal verification documentation used for design sign-off.</li>
+          <li>Contributed to analog IC layout and ran DRC verification in Mentor Graphics EDA tools.</li>
+          </ul>
+        </div>
+      </article>
+  </section>
+
   <section id="skills" class="tint">
     <h2>Skills</h2>
     <dl class="skills">
-        <div><dt>PCB design</dt><dd>Altium Designer, Cadence Allegro, SolidWorks PCB, KiCad, ExpressPCB, AutoCAD</dd></div>
-        <div><dt>Power electronics</dt><dd>Flyback, Buck, Boost and SEPIC converters, PFC front-end design, AC/DC and DC/DC conversion, LED drivers, Wireless Power Transfer (WPT), Battery Management Systems (BMS)</dd></div>
-        <div><dt>Embedded and firmware</dt><dd>STM32 (ARM Cortex-M), TI MCUs, ESP32/ESP8266, AVR, DSPs, Raspberry Pi, FPGA (Xilinx Spartan-6), Embedded C, C++, FreeRTOS, HAL / CMSIS, VHDL</dd></div>
-        <div><dt>Interfaces</dt><dd>I2C, SPI, UART, CAN, USB, Ethernet, Wi-Fi (802.11), Sigfox</dd></div>
-        <div><dt>Simulation and tools</dt><dd>PSpice, Multisim, PSIM, PLECS, MATLAB/Simulink, STM32CubeIDE, STM32CubeMX, Keil µVision5, IAR Embedded Workbench, Git, JIRA</dd></div>
-        <div><dt>Testing and debug</dt><dd>DSO/MSO oscilloscopes, logic analysers, spectrum analysers, function generators, bench PSUs, Chroma LED loads, ST-Link, Segger J-Link, SWD</dd></div>
+        <div><dt>Testing and measurement</dt><dd>DSO/MSO oscilloscopes, logic analysers, spectrum analysers, function generators, bench PSUs, Chroma LED loads, optical power meters, lux meters, anemometers</dd></div>
         <div><dt>Standards and compliance</dt><dd>EMI/EMC testing, UL/cUL, CE/GS, FCC, RoHS, IEC/EN 61000-3-2, ISO 26262 (FMEA, FMEDA, FTA, DFA)</dd></div>
         <div><dt>NPI and component engineering</dt><dd>DFMA, FabOut reviews, ECO management, component lifecycle, PCN analysis, MTBF prediction, derating analysis, obsolescence management</dd></div>
-        <div><dt>Software and edge AI</dt><dd>Python, MATLAB, OpenCV, TensorFlow, PyTorch, ONNX, TensorRT, TFLite for MCUs, Docker, Linux/Bash</dd></div>
+        <div><dt>Software and data</dt><dd>Python, MATLAB, NumPy, SciPy, OpenCV, Linux/Bash, Git/GitHub, Docker</dd></div>
+        <div><dt>Edge AI</dt><dd>TensorFlow, PyTorch, ONNX, TensorRT, TFLite for MCUs</dd></div>
+        <div><dt>Project and PLM tools</dt><dd>JIRA, Agile/Scrum, Asana, Agile PLM, Cesium</dd></div>
+    </dl>
+  </section>
+
+  <section id="hardware">
+    <h2>Hardware</h2>
+    <dl class="skills">
+        <div><dt>PCB and hardware design</dt><dd>Altium Designer, Cadence Allegro, SolidWorks PCB, KiCad, ExpressPCB, AutoCAD</dd></div>
+        <div><dt>Power electronics</dt><dd>Flyback, Buck, Boost and SEPIC converters, PFC front-end design, AC/DC and DC/DC conversion, LED drivers, Wireless Power Transfer (WPT), Battery Management Systems (BMS)</dd></div>
+        <div><dt>Simulation and EDA</dt><dd>PSpice, Multisim, PSIM, PLECS, MATLAB/Simulink, Cadence, Mentor Graphics</dd></div>
+    </dl>
+  </section>
+
+  <section id="firmware" class="tint">
+    <h2>Firmware</h2>
+    <dl class="skills">
+        <div><dt>Embedded platforms</dt><dd>STM32 (ARM Cortex-M), TI MCUs, ESP32/ESP8266, AVR, DSPs, Raspberry Pi, FPGA (Xilinx Spartan-6)</dd></div>
+        <div><dt>Firmware</dt><dd>Embedded C, C++, FreeRTOS / RTOS-based firmware, HAL / CMSIS, real-time signal processing (Kalman, IIR/FIR), VHDL</dd></div>
+        <div><dt>Communication protocols</dt><dd>I2C, SPI, UART, CAN, USB, Ethernet, Wi-Fi (802.11), Sigfox</dd></div>
+        <div><dt>IDEs and toolchains</dt><dd>STM32CubeIDE, STM32CubeMX, Keil µVision5, IAR Embedded Workbench, Arduino IDE, Eclipse</dd></div>
+        <div><dt>Debug tools</dt><dd>ST-Link, Segger J-Link, SWD, Termite, EasyLog</dd></div>
     </dl>
   </section>
 
@@ -259,144 +416,6 @@
           </div>
         </article>
     </div>
-  </section>
-
-  <section id="experience" class="tint">
-    <h2>Work experience</h2>
-      <article class="job">
-        <header>
-          <h3>PhD Researcher: Embedded Sensor Systems &amp; AI <span>(Feb 2024 – Present)</span></h3>
-          <p>Auckland University of Technology (AUT), Auckland, New Zealand</p>
-        </header>
-        <div>
-          <ul>
-          <li>Built end-to-end acquisition, synchronisation, preprocessing and annotation pipelines for multi-modal Image and video, sensor streams (radar, thermopile, capacitive, IMU, PIR, MoCap, VIVE).</li>
-          <li>Applied Kalman, Butterworth and median filtering to raw sensor streams to produce clean, curated ground-truth datasets.</li>
-          <li>Exported models to ONNX and optimised them with TensorRT for low-latency inference. Used CUDA/cuDNN GPU acceleration on NVIDIA hardware. Defined NPU/TPU partitioning strategies for resource-constrained embedded vision targets.</li>
-          </ul>
-        </div>
-      </article>
-      <article class="job">
-        <header>
-          <h3>Senior Hardware &amp; Firmware Researcher <span>(May 2023 – May 2024)</span></h3>
-          <p>AlmaScience, Lisbon, Portugal</p>
-        </header>
-        <div>
-          <ul>
-          <li>Led a team of 3 engineers developing hardware and firmware for medical-grade paper technology and life-science products, taking each design from requirements and schematics through firmware bring-up and production validation.</li>
-          <li>Designed, prototyped and characterised wireless charging devices for paper-based technology, wearable and biomedical products. Built the wireless power transfer (WPT) circuits and firmware control loops, then validated efficiency, thermal performance and coil coupling across operating conditions.</li>
-          <li>Managed PCB development from requirements, component selection and sourcing through multi-layer layout with signal integrity, power planes and EMI zoning. Ran DFM/DRC reviews, released Gerber and drill files, coordinated prototype builds and brought up the boards.</li>
-          <li>Wrote embedded C/C++ firmware for sensor capture and data transmission on ESP32, FPGA and Raspberry Pi prototypes. Brought up motion-capture hardware for bionics research, debugging peripheral initialisation and verifying driver-level firmware.</li>
-          </ul>
-        <details>
-          <summary>Show 4 more</summary>
-          <ul>
-          <li>Designed alcohol-testing equipment for a manufacturing client, a weight-sensing system and a battery management system (BMS).</li>
-          <li>Wrote and ran validation test plans covering functional verification, power sequencing, SPI/I2C/UART interfaces and thermal characterisation. Ran component- and product-level reliability tests across different environmental conditions and issued formal reports with acceptance criteria and deviation records.</li>
-          <li>Prepared schematics, BOMs, assembly drawings and test specifications for CE pre-compliance. Worked with contract PCB assembly suppliers on DFM feedback, component substitutions and first-article inspection, and managed component supply and inventory.</li>
-          <li>Maintained PLC, HMI and CNC configuration backups for production automation systems, and investigated and resolved production hardware faults to restore operation.</li>
-          </ul>
-        </details>
-        </div>
-      </article>
-      <article class="job">
-        <header>
-          <h3>Project Engineer: NPI &amp; Hardware Lifecycle <span>(Dec 2021 – May 2023)</span></h3>
-          <p>Cisco Systems R&amp;D, Bangalore, India</p>
-        </header>
-        <div>
-          <ul>
-          <li>Led a 4-person team supporting new product introduction for the Cisco Silicon One platform, taking boards through qualification from prototype (P0) to production release (P4).</li>
-          <li>Coordinated CAD, firmware, test, hardware, manufacturing and PCB vendor teams to resolve design-change impacts, DFM issues and board bring-up defects, working in Agile PLM, Cesium, Valour, and Cadence Allegro. Provided hardware inputs to manufacturing process instructions.</li>
-          <li>Investigated production escapes and RMA returns hands-on. Inspected and electrically characterised returned boards, documented failure modes, identified root causes and issued failure-analysis reports to quality and engineering teams.</li>
-          <li>Performed hardware functional-safety analyses (FMEA, FMEDA, FTA, DFA) to ISO 26262 Part 5, with formal reports and traceability between safety requirements and hardware design controls.</li>
-          </ul>
-        <details>
-          <summary>Show 4 more</summary>
-          <ul>
-          <li>Ran DFMA reviews and FabOut assessments at each build stage, and managed the resulting ECOs, deviation approvals and engineering-change documentation.</li>
-          <li>Supported pilot builds and production ramp by reviewing assembly process instructions, assessing contract-manufacturer DFM feedback and leading yield investigations. Approved engineering deviations to unblock production.</li>
-          <li>Ran component- and product-level reliability testing across different environmental conditions, alongside MTBF prediction and derating analysis.</li>
-          <li>Managed component engineering across silicon and passive parts, covering lifecycle tracking, PCN impact analysis, obsolescence risk and alternate-part qualification. Kept APN/MPN, qualification, PCN and RoHS compliance records, and handled cost and quality escalations with the Central Purchase Team.</li>
-          </ul>
-        </details>
-        </div>
-      </article>
-      <article class="job">
-        <header>
-          <h3>Senior Embedded Hardware &amp; Firmware Engineer <span>(May 2019 – Dec 2021)</span></h3>
-          <p>Brandenburg UK Pvt. Ltd., Bangalore, India</p>
-        </header>
-        <div>
-          <ul>
-          <li>Led a team of 7–8 engineers and took five products from concept to production: an indoor air-quality IoT device, LED drivers, a high-power supply, a capacitive paste-detection sensor and a laser-based product. Owned each one end to end, from schematic and PCB through testing, validation, manufacturing support and customer support.</li>
-          <li>Built the indoor air-quality IoT device around an STM32F4 with PM2.5, TVOC, CO2 and temperature/RH sensors. Wrote its FreeRTOS firmware for real-time sensor fusion and Kalman/IIR/FIR filtering, added Sigfox and Wi-Fi cloud telemetry and validated sensor accuracy and noise through final qualification.</li>
-          <li>Designed AC/DC and DC/DC LED driver products for high- and low-power lighting, including closed-loop control firmware with duty-cycle control, fault detection and protection state machines. Validated them electrically and thermally under variable load profiles using Chroma LED loads.</li>
-          <li>Designed mains-isolated Flyback converters with PFC front-end stages, covering primary/secondary magnetics, snubber networks and control-IC selection. Measured power factor and THD against IEC/EN 61000-3-2 on the bench.</li>
-          <li>Designed multi-layer mixed-signal PCBs in Altium Designer and SolidWorks PCB, from schematic capture and component selection to layout with power planes, EMI-conscious routing and impedance control. Ran DRC/DFM checks, released Gerber and stack-up packages to vendors and brought up the first articles.</li>
-          <li>Wrote and optimised Embedded C firmware for STM32, TI and ESP32/ESP8266 targets in STM32CubeIDE, Keil µVision5 and IAR Workbench. Implemented and validated I2C, SPI, CAN, UART, Ethernet, Wi-Fi and Sigfox communication stacks.</li>
-          <li>Led EMI/EMC pre-compliance test campaigns and worked with accredited labs on UL/cUL, CE/GS, FCC and RoHS certification, producing the formal test reports needed for international markets.</li>
-          </ul>
-        <details>
-          <summary>Show 11 more</summary>
-          <ul>
-          <li>Ran design reviews, mentored junior engineers and set the team's firmware coding and documentation standards.</li>
-          <li>Designed synchronous Buck, Boost and SEPIC DC/DC stages for battery- and bus-powered products, selecting control ICs, inductors, MOSFETs and compensation networks. Verified efficiency, load/line regulation, transient response and ripple across temperature.</li>
-          <li>Designed board-level power management around 32/64-bit ARM Cortex MCUs and TI processors, with Buck, Boost and LDO regulators, oscillators, on-board battery management and bidirectional charging. Verified power-on sequencing and peripheral bring-up.</li>
-          <li>Ran worst-case simulations and calculations in PSpice, PSIM and MATLAB/Simulink to verify designs before build. Reduced BOM cost through component reviews and equivalent-part substitution.</li>
-          <li>Integrated capacitive, optical and touchpad sensing into complete products, including the capacitive paste-detection sensor. Validated noise performance and system response from sensor selection to final qualification.</li>
-          <li>Wrote hardware test plans, procedures and validation reports for DVT and PVT, with acceptance criteria for voltage, current, efficiency, ripple and timing margins. Ran component- and product-level reliability tests across different environmental conditions and kept the deviation and qualification records.</li>
-          <li>Debugged, soldered, reworked, flashed and functionally tested boards from prototype to production. Isolated faults at component and board level with oscilloscopes, logic analysers, bench PSUs and ST-Link/Segger debuggers.</li>
-          <li>Resolved field failures and production faults by reproducing them in the lab, capturing scope and logic-analyser waveforms and isolating the failing components. Issued corrective design or BOM updates.</li>
-          <li>Supported contract manufacturers through FAI and production ramp, resolving assembly and in-circuit test issues, reviewing process deviations and approving engineering changes that fixed yield problems.</li>
-          <li>Supported customers and system integrators after sale by triaging field failure reports, diagnosing issues in the lab and writing application notes, troubleshooting guides and corrective-action reports.</li>
-          <li>Set up and equipped the in-house power electronics and embedded systems R&amp;D lab and established its test standards. The lab supported product development, validation and failure analysis.</li>
-          </ul>
-        </details>
-        </div>
-      </article>
-      <article class="job">
-        <header>
-          <h3>Embedded Hardware Engineer <span>(Jun 2018 – May 2019)</span></h3>
-          <p>Brandenburg UK Pvt. Ltd., Bangalore, India</p>
-        </header>
-        <div>
-          <ul>
-          <li>Designed and brought up prototype boards on STM32 (ARM Cortex-M), TI, AVR, DSP and Xilinx Spartan-6 FPGA platforms, running power-on sequencing tests and peripheral bring-up.</li>
-          <li>Wrote and verified driver-level firmware for USB, SPI, I2C, CAN and UART interfaces in Keil µVision5 on STM32F4 Discovery and evaluation boards.</li>
-          <li>Integrated RF transceiver modules into wireless sensor devices, addressed signal-integrity requirements and characterised antenna performance with bench RF instrumentation.</li>
-          </ul>
-        <details>
-          <summary>Show 2 more</summary>
-          <ul>
-          <li>Wrote hardware design specifications, test plans and formal test-result documentation, and kept engineering records under revision control through each design iteration.</li>
-          <li>Set up and maintained embedded test infrastructure, PCB debugging workstations and component characterisation benches.</li>
-          </ul>
-        </details>
-        </div>
-      </article>
-      <article class="job">
-        <header>
-          <h3>IC Design &amp; Verification Engineer <span>(2016 – 2017)</span></h3>
-          <p>Texas Instruments, Florida, USA</p>
-        </header>
-        <div>
-          <ul>
-          <li>Tested and verified analog and digital ICs, running functional test sequences and documenting pass/fail results against specifications.</li>
-          <li>Captured waveforms and took parametric and frequency-response measurements, then wrote the formal verification documentation used for design sign-off.</li>
-          <li>Contributed to analog IC layout and ran DRC verification in Mentor Graphics EDA tools.</li>
-          </ul>
-        </div>
-      </article>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <ul class="edu">
-      <li><strong>PhD, AI-Integrated Sensor Systems (2023 – present)</strong><br>Auckland University of Technology (AUT), New Zealand</li>
-      <li><strong>M.Tech., Power Electronics and Drive Systems Engineering (2017 – 2019)</strong><br>Vellore Institute of Technology (VIT), India</li>
-      <li><strong>B.Tech., Electronics and Communication Engineering (2012 – 2016)</strong><br>Shri Mata Vaishno Devi University, India</li>
-    </ul>
   </section>
 </main>
 
