@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sajid Mohammad, hardware engineer</title>
+<meta name="description" content="Power electronics and embedded hardware engineer in Auckland, New Zealand. PCB projects, skills and work experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Sections">
+  <a class="home" href="#top">Sajid Mohammad</a>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="intro">
+    <img class="face" src="images/sajid-mohammad.jpg" width="440" height="440" alt="Sajid Mohammad">
+    <h1>Sajid Mohammad</h1>
+    <p class="role">Power Electronics &amp; Embedded Hardware Engineer</p>
+    <p>I take electronics from requirements and schematic through PCB layout, firmware and testing to production.</p>
+    <p class="buttons">
+      <a class="main" href="Sajid_Mohammad_Resume.pdf">Resume</a>
+      <a href="https://github.com/sajid0093466">GitHub</a>
+      <a href="https://www.linkedin.com/in/sajid-m-415118156/">LinkedIn</a>
+      <a href="mailto:sajidmohammad68@gmail.com">Email</a>
+    </p>
+    <p class="note">Auckland, New Zealand. Fully authorised to work in NZ, no employer sponsorship required.</p>
+  </div>
+  <img class="board" src="images/ev-charger-ac-7kw.jpg" width="1100" height="856" alt="3D picture of the 7 kW AC charger board">
+</header>
+
+<main>
+  <section id="about">
+    <h2>About</h2>
+    <div class="lead">
+      <p>Embedded hardware and power electronics engineer with 7+ years of industry experience. My work covers mixed-signal PCB design, power conversion, embedded firmware and hardware validation.</p>
+      <p>I have delivered hardware end-to-end for IoT sensing products, industrial power conversion, LED lighting and multi-modal sensor platforms. This includes EMI/EMC pre-compliance, UL/CE/FCC certification, NPI and production release.</p>
+      <p>I have worked with hardware, firmware, manufacturing, test and supply chain teams across India, Portugal, the UK and New Zealand.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="tint">
+    <h2>Skills</h2>
+    <dl class="skills">
+        <div><dt>PCB design</dt><dd>Altium Designer, Cadence Allegro, SolidWorks PCB, KiCad, ExpressPCB, AutoCAD</dd></div>
+        <div><dt>Power electronics</dt><dd>Flyback, Buck, Boost and SEPIC converters, PFC front-end design, AC/DC and DC/DC conversion, LED drivers, Wireless Power Transfer (WPT), Battery Management Systems (BMS)</dd></div>
+        <div><dt>Embedded and firmware</dt><dd>STM32 (ARM Cortex-M), TI MCUs, ESP32/ESP8266, AVR, DSPs, Raspberry Pi, FPGA (Xilinx Spartan-6), Embedded C, C++, FreeRTOS, HAL / CMSIS, VHDL</dd></div>
+        <div><dt>Interfaces</dt><dd>I2C, SPI, UART, CAN, USB, Ethernet, Wi-Fi (802.11), Sigfox</dd></div>
+        <div><dt>Simulation and tools</dt><dd>PSpice, Multisim, PSIM, PLECS, MATLAB/Simulink, STM32CubeIDE, STM32CubeMX, Keil µVision5, IAR Embedded Workbench, Git, JIRA</dd></div>
+        <div><dt>Testing and debug</dt><dd>DSO/MSO oscilloscopes, logic analysers, spectrum analysers, function generators, bench PSUs, Chroma LED loads, ST-Link, Segger J-Link, SWD</dd></div>
+        <div><dt>Standards and compliance</dt><dd>EMI/EMC testing, UL/cUL, CE/GS, FCC, RoHS, IEC/EN 61000-3-2, ISO 26262 (FMEA, FMEDA, FTA, DFA)</dd></div>
+        <div><dt>NPI and component engineering</dt><dd>DFMA, FabOut reviews, ECO management, component lifecycle, PCN analysis, MTBF prediction, derating analysis, obsolescence management</dd></div>
+        <div><dt>Software and edge AI</dt><dd>Python, MATLAB, OpenCV, TensorFlow, PyTorch, ONNX, TensorRT, TFLite for MCUs, Docker, Linux/Bash</dd></div>
+    </dl>
+  </section>
+
+  <section id="projects">
+    <h2>PCB projects</h2>
+    <p class="sub">The pictures are 3D views from KiCad. PCB files and firmware are shared only with my permission.</p>
+    <div class="cards">
+        <article class="card" id="ev-charger-ac-7kw">
+          <img src="images/ev-charger-ac-7kw.jpg" width="1100" height="856" loading="lazy" alt="3D picture of the AC charger 7 kW board">
+          <div class="body">
+            <h3>AC charger 7 kW</h3>
+            <p>Wall charger board for electric vehicles. It holds the power relay, protection, energy meter, pilot signal and network connection.</p>
+            <ul>
+              <li>230 V, one phase, 32 A, 7.4 kW</li>
+              <li>Hardware trip for 6 mA DC and 30 mA AC residual current</li>
+              <li>Separate safety (STM32G0) and network (ESP32-S3) processors</li>
+              <li>115 x 130 mm, 4 layers, 2 oz outer copper, 265 parts</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout and production files.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. No firmware yet. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/ev-charger-ac-7kw">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20AC%20charger%207%20kW">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="ev-charger-dc-30kw">
+          <img src="images/ev-charger-dc-30kw.jpg" width="1100" height="856" loading="lazy" alt="3D picture of the DC charger 30 kW control board board">
+          <div class="body">
+            <h3>DC charger 30 kW control board</h3>
+            <p>Control board for a DC fast charger with a ready-made 30 kW power module. One board serves CCS2 and GB/T vehicles.</p>
+            <ul>
+              <li>HomePlug Green PHY modem for DIN 70121 and ISO 15118</li>
+              <li>Insulated CAN and RS-485, six contactor outputs</li>
+              <li>Raspberry Pi CM4 plus a separate STM32G0 safety processor</li>
+              <li>165 x 116 mm, 4 layers, 348 parts</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout and production files.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. No firmware yet. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/ev-charger-dc-30kw">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20DC%20charger%2030%20kW%20control%20board">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="smart-ring">
+          <img src="images/smart-ring.jpg" width="1100" height="493" loading="lazy" alt="3D picture of the Smart ring board">
+          <div class="body">
+            <h3>Smart ring</h3>
+            <p>Ring electronics with Bluetooth and motion sensing, plus a pulse and temperature, touch or vibration part.</p>
+            <ul>
+              <li>Nordic nRF54L15, Bosch BMI270, 4 MB memory</li>
+              <li>Flexible 4-layer board, 0.2 mm thick</li>
+              <li>Three designs with 11 boards, from ring size US 10</li>
+              <li>nPM1304 charger with a second cell protection chip</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout, production files and firmware.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad, nRF Connect SDK</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. Firmware compiles and passes its tests on a PC. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/smart-ring">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20Smart%20ring">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="imu-ble-sensor">
+          <img src="images/imu-ble-sensor.jpg" width="1100" height="926" loading="lazy" alt="3D picture of the IMU BLE sensor board">
+          <div class="body">
+            <h3>IMU BLE sensor</h3>
+            <p>Small wearable motion sensor for activity, posture and gait tracking. It streams over Bluetooth or USB, or records to its own memory.</p>
+            <ul>
+              <li>Nordic nRF52840, BMI270 and LIS2MDL, 9 axes</li>
+              <li>25 to 400 samples a second, 8 MB memory</li>
+              <li>USB-C, lithium charger and cell protection</li>
+              <li>22 x 38 mm or 27 x 27 mm, 4 layers</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout, production files and firmware.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad, nRF Connect SDK</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. Firmware compiles and passes its tests on a PC. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/imu-ble-sensor">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20IMU%20BLE%20sensor">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="mosquito-counter">
+          <img src="images/mosquito-counter.jpg" width="1100" height="856" loading="lazy" alt="3D picture of the Mosquito counter board">
+          <div class="body">
+            <h3>Mosquito counter</h3>
+            <p>Counts mosquitoes with an optical sensor and sends the count and position over 4G. One board replaces the six modules of the prototype.</p>
+            <ul>
+              <li>STM32L431, SIM7672G LTE Cat 1 modem with GPS</li>
+              <li>10.5 to 15 V supply, solar and battery powered</li>
+              <li>About 80 µA standby from 12 V, calculated</li>
+              <li>50 x 50 mm, 4 layers, 101 parts</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout, production files and firmware.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad, Zephyr</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. Firmware compiles and passes its tests on a PC. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/mosquito-counter">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20Mosquito%20counter">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="pest-detect">
+          <img src="images/pest-detect.jpg" width="1100" height="856" loading="lazy" alt="3D picture of the PestDetect rodent sensor board">
+          <div class="body">
+            <h3>PestDetect rodent sensor</h3>
+            <p>Battery sensor that finds rats and mice with a small thermal camera and reports them over LoRaWAN.</p>
+            <ul>
+              <li>STM32WLE5 LoRaWAN module, MLX90640 thermal camera</li>
+              <li>About 4 µA sleep current, calculated</li>
+              <li>About 5 years on four lithium AA cells, calculated</li>
+              <li>45 x 30 mm, 2 layers, 34 parts</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout, production files and firmware.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad, Zephyr</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. Firmware compiles and passes its tests on a PC. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/pest-detect">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20PestDetect%20rodent%20sensor">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="door-contact-sensor">
+          <img src="images/door-contact-sensor.jpg" width="1100" height="856" loading="lazy" alt="3D picture of the Door contact sensor board">
+          <div class="body">
+            <h3>Door contact sensor</h3>
+            <p>Battery sensor that reports over LoRaWAN when a door or window opens or closes.</p>
+            <ul>
+              <li>STM32WLE5 LoRaWAN module, reed switch</li>
+              <li>Runs straight from two AAA cells, no regulator</li>
+              <li>2.3 µA sleep current with the door shut, calculated</li>
+              <li>80 x 26 mm, 2 layers, 17 parts</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout, production files and firmware.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad, Zephyr</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. Firmware compiles and passes its tests on a PC. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/door-contact-sensor">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20Door%20contact%20sensor">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="pir-sensor-hub">
+          <img src="images/pir-sensor-hub.jpg" width="1100" height="732" loading="lazy" alt="3D picture of the PIR sensor hub board">
+          <div class="body">
+            <h3>PIR sensor hub</h3>
+            <p>Reads five PIR motion sensors and sends their signals to a PC over USB-C.</p>
+            <ul>
+              <li>STM32F103, 5 digital and 5 analog inputs</li>
+              <li>USB 2.0 full speed with ESD protection</li>
+              <li>Compact redesign of a 46.25 x 46.25 mm board</li>
+              <li>43 x 40 mm or 35 x 33 mm, 2 layers</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout, production files and firmware.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad, Zephyr</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. Firmware compiles and passes its tests on a PC. No board has been built yet.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/pir-sensor-hub">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20PIR%20sensor%20hub">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="smart-floor-node">
+          <img src="images/smart-floor-node.jpg" width="1100" height="732" loading="lazy" alt="3D picture of the Smart Floor node board">
+          <div class="body">
+            <h3>Smart Floor node</h3>
+            <p>Capacitive sensor node for floor panels. Three compact layouts of an earlier 160 x 30 mm board.</p>
+            <ul>
+              <li>STM32F103, 25 capacitive channels</li>
+              <li>Board area cut by 60 to 79 %</li>
+              <li>Longest sense line cut from 63.8 mm to 22.1 to 42.7 mm</li>
+              <li>32 x 32, 49 x 26 or 63.5 x 30 mm, 2 layers</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout and production files.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad, Freerouting</dd></div>
+              <div><dt>Result</dt><dd>All three layouts show 0 design rule errors, 0 warnings and 0 unconnected nets.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/smart-floor-node">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20Smart%20Floor%20node">Request design files</a></p>
+          </div>
+        </article>
+        <article class="card" id="aqi-4l">
+          <img src="images/aqi-4l.jpg" width="1100" height="730" loading="lazy" alt="3D picture of the AQI_4L air quality monitor board">
+          <div class="body">
+            <h3>AQI_4L air quality monitor</h3>
+            <p>Air quality monitor for CO2, particles, CO and VOC, with Wi-Fi, Sigfox and a battery.</p>
+            <ul>
+              <li>STM32L433, SCD30 (CO2) and SPS30 (particles)</li>
+              <li>CO sensor with op-amp front end, VOC sensor</li>
+              <li>Battery charger, fuel gauge and buck-boost supply</li>
+              <li>100 x 80 mm, 4 layers</li>
+            </ul>
+            <dl>
+              <div><dt>My role</dt><dd>Schematic, PCB layout and production files.</dd></div>
+              <div><dt>Tools</dt><dd>KiCad</dd></div>
+              <div><dt>Result</dt><dd>Passes all KiCad design checks. Some points are still open before ordering.</dd></div>
+            </dl>
+            <p class="links"><a href="https://github.com/sajid0093466/engineering-portfolio/tree/main/projects/aqi-4l">Project folder</a> <a href="mailto:sajidmohammad68@gmail.com?subject=Design%20file%20request:%20AQI_4L%20air%20quality%20monitor">Request design files</a></p>
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <section id="experience" class="tint">
+    <h2>Work experience</h2>
+      <article class="job">
+        <header>
+          <h3>PhD Researcher: Embedded Sensor Systems &amp; AI <span>(Feb 2024 – Present)</span></h3>
+          <p>Auckland University of Technology (AUT), Auckland, New Zealand</p>
+        </header>
+        <div>
+          <ul>
+          <li>Built end-to-end acquisition, synchronisation, preprocessing and annotation pipelines for multi-modal Image and video, sensor streams (radar, thermopile, capacitive, IMU, PIR, MoCap, VIVE).</li>
+          <li>Applied Kalman, Butterworth and median filtering to raw sensor streams to produce clean, curated ground-truth datasets.</li>
+          <li>Exported models to ONNX and optimised them with TensorRT for low-latency inference. Used CUDA/cuDNN GPU acceleration on NVIDIA hardware. Defined NPU/TPU partitioning strategies for resource-constrained embedded vision targets.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Senior Hardware &amp; Firmware Researcher <span>(May 2023 – May 2024)</span></h3>
+          <p>AlmaScience, Lisbon, Portugal</p>
+        </header>
+        <div>
+          <ul>
+          <li>Led a team of 3 engineers developing hardware and firmware for medical-grade paper technology and life-science products, taking each design from requirements and schematics through firmware bring-up and production validation.</li>
+          <li>Designed, prototyped and characterised wireless charging devices for paper-based technology, wearable and biomedical products. Built the wireless power transfer (WPT) circuits and firmware control loops, then validated efficiency, thermal performance and coil coupling across operating conditions.</li>
+          <li>Managed PCB development from requirements, component selection and sourcing through multi-layer layout with signal integrity, power planes and EMI zoning. Ran DFM/DRC reviews, released Gerber and drill files, coordinated prototype builds and brought up the boards.</li>
+          <li>Wrote embedded C/C++ firmware for sensor capture and data transmission on ESP32, FPGA and Raspberry Pi prototypes. Brought up motion-capture hardware for bionics research, debugging peripheral initialisation and verifying driver-level firmware.</li>
+          </ul>
+        <details>
+          <summary>Show 4 more</summary>
+          <ul>
+          <li>Designed alcohol-testing equipment for a manufacturing client, a weight-sensing system and a battery management system (BMS).</li>
+          <li>Wrote and ran validation test plans covering functional verification, power sequencing, SPI/I2C/UART interfaces and thermal characterisation. Ran component- and product-level reliability tests across different environmental conditions and issued formal reports with acceptance criteria and deviation records.</li>
+          <li>Prepared schematics, BOMs, assembly drawings and test specifications for CE pre-compliance. Worked with contract PCB assembly suppliers on DFM feedback, component substitutions and first-article inspection, and managed component supply and inventory.</li>
+          <li>Maintained PLC, HMI and CNC configuration backups for production automation systems, and investigated and resolved production hardware faults to restore operation.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Project Engineer: NPI &amp; Hardware Lifecycle <span>(Dec 2021 – May 2023)</span></h3>
+          <p>Cisco Systems R&amp;D, Bangalore, India</p>
+        </header>
+        <div>
+          <ul>
+          <li>Led a 4-person team supporting new product introduction for the Cisco Silicon One platform, taking boards through qualification from prototype (P0) to production release (P4).</li>
+          <li>Coordinated CAD, firmware, test, hardware, manufacturing and PCB vendor teams to resolve design-change impacts, DFM issues and board bring-up defects, working in Agile PLM, Cesium, Valour, and Cadence Allegro. Provided hardware inputs to manufacturing process instructions.</li>
+          <li>Investigated production escapes and RMA returns hands-on. Inspected and electrically characterised returned boards, documented failure modes, identified root causes and issued failure-analysis reports to quality and engineering teams.</li>
+          <li>Performed hardware functional-safety analyses (FMEA, FMEDA, FTA, DFA) to ISO 26262 Part 5, with formal reports and traceability between safety requirements and hardware design controls.</li>
+          </ul>
+        <details>
+          <summary>Show 4 more</summary>
+          <ul>
+          <li>Ran DFMA reviews and FabOut assessments at each build stage, and managed the resulting ECOs, deviation approvals and engineering-change documentation.</li>
+          <li>Supported pilot builds and production ramp by reviewing assembly process instructions, assessing contract-manufacturer DFM feedback and leading yield investigations. Approved engineering deviations to unblock production.</li>
+          <li>Ran component- and product-level reliability testing across different environmental conditions, alongside MTBF prediction and derating analysis.</li>
+          <li>Managed component engineering across silicon and passive parts, covering lifecycle tracking, PCN impact analysis, obsolescence risk and alternate-part qualification. Kept APN/MPN, qualification, PCN and RoHS compliance records, and handled cost and quality escalations with the Central Purchase Team.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Senior Embedded Hardware &amp; Firmware Engineer <span>(May 2019 – Dec 2021)</span></h3>
+          <p>Brandenburg UK Pvt. Ltd., Bangalore, India</p>
+        </header>
+        <div>
+          <ul>
+          <li>Led a team of 7–8 engineers and took five products from concept to production: an indoor air-quality IoT device, LED drivers, a high-power supply, a capacitive paste-detection sensor and a laser-based product. Owned each one end to end, from schematic and PCB through testing, validation, manufacturing support and customer support.</li>
+          <li>Built the indoor air-quality IoT device around an STM32F4 with PM2.5, TVOC, CO2 and temperature/RH sensors. Wrote its FreeRTOS firmware for real-time sensor fusion and Kalman/IIR/FIR filtering, added Sigfox and Wi-Fi cloud telemetry and validated sensor accuracy and noise through final qualification.</li>
+          <li>Designed AC/DC and DC/DC LED driver products for high- and low-power lighting, including closed-loop control firmware with duty-cycle control, fault detection and protection state machines. Validated them electrically and thermally under variable load profiles using Chroma LED loads.</li>
+          <li>Designed mains-isolated Flyback converters with PFC front-end stages, covering primary/secondary magnetics, snubber networks and control-IC selection. Measured power factor and THD against IEC/EN 61000-3-2 on the bench.</li>
+          <li>Designed multi-layer mixed-signal PCBs in Altium Designer and SolidWorks PCB, from schematic capture and component selection to layout with power planes, EMI-conscious routing and impedance control. Ran DRC/DFM checks, released Gerber and stack-up packages to vendors and brought up the first articles.</li>
+          <li>Wrote and optimised Embedded C firmware for STM32, TI and ESP32/ESP8266 targets in STM32CubeIDE, Keil µVision5 and IAR Workbench. Implemented and validated I2C, SPI, CAN, UART, Ethernet, Wi-Fi and Sigfox communication stacks.</li>
+          <li>Led EMI/EMC pre-compliance test campaigns and worked with accredited labs on UL/cUL, CE/GS, FCC and RoHS certification, producing the formal test reports needed for international markets.</li>
+          </ul>
+        <details>
+          <summary>Show 11 more</summary>
+          <ul>
+          <li>Ran design reviews, mentored junior engineers and set the team's firmware coding and documentation standards.</li>
+          <li>Designed synchronous Buck, Boost and SEPIC DC/DC stages for battery- and bus-powered products, selecting control ICs, inductors, MOSFETs and compensation networks. Verified efficiency, load/line regulation, transient response and ripple across temperature.</li>
+          <li>Designed board-level power management around 32/64-bit ARM Cortex MCUs and TI processors, with Buck, Boost and LDO regulators, oscillators, on-board battery management and bidirectional charging. Verified power-on sequencing and peripheral bring-up.</li>
+          <li>Ran worst-case simulations and calculations in PSpice, PSIM and MATLAB/Simulink to verify designs before build. Reduced BOM cost through component reviews and equivalent-part substitution.</li>
+          <li>Integrated capacitive, optical and touchpad sensing into complete products, including the capacitive paste-detection sensor. Validated noise performance and system response from sensor selection to final qualification.</li>
+          <li>Wrote hardware test plans, procedures and validation reports for DVT and PVT, with acceptance criteria for voltage, current, efficiency, ripple and timing margins. Ran component- and product-level reliability tests across different environmental conditions and kept the deviation and qualification records.</li>
+          <li>Debugged, soldered, reworked, flashed and functionally tested boards from prototype to production. Isolated faults at component and board level with oscilloscopes, logic analysers, bench PSUs and ST-Link/Segger debuggers.</li>
+          <li>Resolved field failures and production faults by reproducing them in the lab, capturing scope and logic-analyser waveforms and isolating the failing components. Issued corrective design or BOM updates.</li>
+          <li>Supported contract manufacturers through FAI and production ramp, resolving assembly and in-circuit test issues, reviewing process deviations and approving engineering changes that fixed yield problems.</li>
+          <li>Supported customers and system integrators after sale by triaging field failure reports, diagnosing issues in the lab and writing application notes, troubleshooting guides and corrective-action reports.</li>
+          <li>Set up and equipped the in-house power electronics and embedded systems R&amp;D lab and established its test standards. The lab supported product development, validation and failure analysis.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>Embedded Hardware Engineer <span>(Jun 2018 – May 2019)</span></h3>
+          <p>Brandenburg UK Pvt. Ltd., Bangalore, India</p>
+        </header>
+        <div>
+          <ul>
+          <li>Designed and brought up prototype boards on STM32 (ARM Cortex-M), TI, AVR, DSP and Xilinx Spartan-6 FPGA platforms, running power-on sequencing tests and peripheral bring-up.</li>
+          <li>Wrote and verified driver-level firmware for USB, SPI, I2C, CAN and UART interfaces in Keil µVision5 on STM32F4 Discovery and evaluation boards.</li>
+          <li>Integrated RF transceiver modules into wireless sensor devices, addressed signal-integrity requirements and characterised antenna performance with bench RF instrumentation.</li>
+          </ul>
+        <details>
+          <summary>Show 2 more</summary>
+          <ul>
+          <li>Wrote hardware design specifications, test plans and formal test-result documentation, and kept engineering records under revision control through each design iteration.</li>
+          <li>Set up and maintained embedded test infrastructure, PCB debugging workstations and component characterisation benches.</li>
+          </ul>
+        </details>
+        </div>
+      </article>
+      <article class="job">
+        <header>
+          <h3>IC Design &amp; Verification Engineer <span>(2016 – 2017)</span></h3>
+          <p>Texas Instruments, Florida, USA</p>
+        </header>
+        <div>
+          <ul>
+          <li>Tested and verified analog and digital ICs, running functional test sequences and documenting pass/fail results against specifications.</li>
+          <li>Captured waveforms and took parametric and frequency-response measurements, then wrote the formal verification documentation used for design sign-off.</li>
+          <li>Contributed to analog IC layout and ran DRC verification in Mentor Graphics EDA tools.</li>
+          </ul>
+        </div>
+      </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><strong>PhD, AI-Integrated Sensor Systems (2023 – present)</strong><br>Auckland University of Technology (AUT), New Zealand</li>
+      <li><strong>M.Tech., Power Electronics and Drive Systems Engineering (2017 – 2019)</strong><br>Vellore Institute of Technology (VIT), India</li>
+      <li><strong>B.Tech., Electronics and Communication Engineering (2012 – 2016)</strong><br>Shri Mata Vaishno Devi University, India</li>
+    </ul>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Contact</h2>
+  <p>I am looking for hardware, embedded, firmware and PCB engineering roles.</p>
+  <p><a class="mail" href="mailto:sajidmohammad68@gmail.com">sajidmohammad68@gmail.com</a></p>
+  <p><a href="https://www.linkedin.com/in/sajid-m-415118156/">LinkedIn</a> <a href="https://github.com/sajid0093466">GitHub</a> <a href="Sajid_Mohammad_Resume.pdf">Resume</a></p>
+</footer>
+</body>
+</html>
