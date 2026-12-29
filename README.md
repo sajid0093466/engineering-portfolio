@@ -7,6 +7,7 @@ Portfolio of Sajid Mohammad, power electronics and embedded hardware engineer.
 | [AC charger 7 kW](projects/ev-charger-ac-7kw) | Wall charger board for electric vehicles. It holds the power relay, protection, energy meter, pilot signal and network connection. |
 | [DC charger 30 kW control board](projects/ev-charger-dc-30kw) | Control board for a DC fast charger with a ready-made 30 kW power module. One board serves CCS2 and GB/T vehicles. |
 | [Hydroponic controller](projects/hydroponic-controller) | Controls two hydroponic tanks. It measures pH, EC, temperature, level and flow, and drives eight dosing pumps on a 24 V supply. |
+| [NAV digital card](projects/nav-digital-card) | Digital card for an aircraft navigation receiver. It samples the receiver signals and processes them in an FPGA and a signal processor. |
 | [Smart ring](projects/smart-ring) | Ring electronics with Bluetooth and motion sensing, plus a pulse and temperature, touch or vibration part. |
 | [IMU BLE sensor](projects/imu-ble-sensor) | Small wearable motion sensor for activity, posture and gait tracking. It streams over Bluetooth or USB, or records to its own memory. |
 | [Mosquito counter](projects/mosquito-counter) | Counts mosquitoes with an optical sensor and sends the count and position over 4G. One board replaces the six modules of the prototype. |
